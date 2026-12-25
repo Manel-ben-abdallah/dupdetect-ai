@@ -14,7 +14,7 @@ An NLP engine that flags duplicate bug reports from their text, logs and screens
 Duplicate Jira bug reports waste validation and development time on Android Automotive OS software.
 
 ### Architecture
-![architecture](docs/architecture.svg)
+![architecture](docs/architecture.svg?v=ab68923a)
 
 `Jira REST API` → `SQLite` → `Parsing: text, logs, OCR` → `TF-IDF + fuzzy pre-selection` → `Fine-tuned MiniLM + FAISS` → `Hybrid score` → `Flask API + web UI`
 
@@ -50,7 +50,7 @@ Un moteur NLP qui repère les rapports de bugs en double à partir du texte, des
 Les rapports de bugs Jira en double font perdre du temps aux équipes de validation et de développement Android Automotive OS.
 
 ### Architecture
-![architecture](docs/architecture.svg)
+![architecture](docs/architecture.svg?v=ab68923a)
 
 `Jira REST API` → `SQLite` → `Parsing: text, logs, OCR` → `TF-IDF + fuzzy pre-selection` → `Fine-tuned MiniLM + FAISS` → `Hybrid score` → `Flask API + web UI`
 
