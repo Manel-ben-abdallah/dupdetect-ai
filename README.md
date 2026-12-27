@@ -11,7 +11,7 @@ An NLP engine that flags duplicate bug reports from their text, logs and screens
 > **Confidentiality note** — this project was carried out for a company. The source code, data and internal screenshots belong to the company and are not published. This repository documents the problem, the architecture, my contribution and the results.
 
 ### Problem
-Duplicate Jira bug reports waste validation and development time on Android Automotive OS software.
+How can duplicate bugs be identified in an embedded Android environment, when the same bug is described in different words, when logs change from one occurrence to the next (timestamps, memory addresses, process IDs), and when the useful information is spread across the ticket text, log files and screenshots? Native Jira search only matches keywords, attachments are never analysed, and a base of several thousand tickets cannot be checked by hand before each new report.
 
 ### Architecture
 ![architecture](docs/architecture.svg?v=1492fdc5)
@@ -47,7 +47,7 @@ Un moteur NLP qui repère les rapports de bugs en double à partir du texte, des
 > **Confidentialité** — projet réalisé en entreprise. Le code source, les données et les captures internes appartiennent à l'entreprise et ne sont pas publiés. Ce dépôt présente le problème, l'architecture, ma contribution et les résultats.
 
 ### Problème
-Les rapports de bugs Jira en double font perdre du temps aux équipes de validation et de développement Android Automotive OS.
+Comment identifier les bugs en double dans un environnement Android embarqué, quand un même bug est décrit avec des mots différents, que les logs changent d'une occurrence à l'autre (timestamps, adresses mémoire, identifiants de processus) et que l'information utile est répartie entre le texte du ticket, les fichiers de logs et les captures d'écran ? La recherche native de Jira ne compare que des mots-clés, les pièces jointes ne sont jamais analysées, et une base de plusieurs milliers de tickets ne peut pas être vérifiée à la main avant chaque nouvelle déclaration.
 
 ### Architecture
 ![architecture](docs/architecture.svg?v=1492fdc5)
