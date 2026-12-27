@@ -14,13 +14,13 @@ An NLP engine that flags duplicate bug reports from their text, logs and screens
 Duplicate Jira bug reports waste validation and development time on Android Automotive OS software.
 
 ### Architecture
-![architecture](docs/architecture.svg?v=ab68923a)
+![architecture](docs/architecture.svg?v=1492fdc5)
 
 `Jira REST API` → `SQLite` → `Parsing: text, logs, OCR` → `TF-IDF + fuzzy pre-selection` → `Fine-tuned MiniLM + FAISS` → `Hybrid score` → `Flask API + web UI`
 
 ### My contribution
 - Sole developer of the engine: design, data pipeline, fine-tuning, API and UI
-- Fine-tuned a Sentence-Transformer (MiniLM, TripletLoss) on 10,000 auto-generated triplets — no manual labelling
+- Fine-tuned a Sentence-Transformer (MiniLM) for semantic similarity — no manual labelling
 - Hybrid search: TF-IDF and fuzzy pre-selection, then FAISS scoring
 - Screenshot understanding with OCR (EasyOCR, OpenCV)
 - Jira REST API, SQLite, Flask API and web UI; runs 100 % locally on CPU (data confidentiality)
@@ -50,13 +50,13 @@ Un moteur NLP qui repère les rapports de bugs en double à partir du texte, des
 Les rapports de bugs Jira en double font perdre du temps aux équipes de validation et de développement Android Automotive OS.
 
 ### Architecture
-![architecture](docs/architecture.svg?v=ab68923a)
+![architecture](docs/architecture.svg?v=1492fdc5)
 
 `Jira REST API` → `SQLite` → `Parsing: text, logs, OCR` → `TF-IDF + fuzzy pre-selection` → `Fine-tuned MiniLM + FAISS` → `Hybrid score` → `Flask API + web UI`
 
 ### Ma contribution
 - Seule développeuse du moteur : conception, pipeline de données, fine-tuning, API et interface
-- Fine-tuning d'un Sentence-Transformer (MiniLM, TripletLoss) sur 10 000 triplets générés automatiquement, sans annotation manuelle
+- Fine-tuning d'un Sentence-Transformer (MiniLM) pour la similarité sémantique, sans annotation manuelle
 - Recherche hybride : présélection TF-IDF et correspondance approximative, puis scoring FAISS
 - Compréhension des captures d'écran par OCR (EasyOCR, OpenCV)
 - API REST Jira, SQLite, API Flask et interface web ; exécution 100 % locale sur CPU (confidentialité des données)
